@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on **full stack web apps and softwares using Next.js & PHP**<br>👥 I'm looking to collaborate on **open source projects & real-world web solutions**<br>🤝 I'm looking for help with **system design & scalable backend architecture**<br>🌱 I'm currently learning **advanced React patterns, REST APIs & Python scripting**<br>💬 Ask me about **React, Next.js, PHP, MongoDB, MySQL, Python**<br>⚡ Fun fact: **I debug with console.log and I'm not ashamed of it 😄**<br>
+🔭 I'm currently working on **full stack web apps and softwares using Node.js & React**<br>👥 I'm looking to collaborate on **open source projects & real-world web solutions**<br>🤝 I'm looking for help with **system design & scalable backend architecture**<br>🌱 I'm currently learning **advanced React patterns, REST APIs & Python scripting**<br>💬 Ask me about **React, Node.js, PHP, MongoDB, MySQL, Python**<br>⚡ Fun fact: **I debug with console.log and I'm not ashamed of it 😄**<br>
 
 
 ## 🌐 Socials:
